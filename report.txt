@@ -1,0 +1,4 @@
+Password Strength: Medium
+Suggestions:
+- Add at least one uppercase letter.
+- Add at least one special character.
